@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T08:01:02.560846+00:00",
+  "generatedAt": "2026-11-29T08:07:36.382045+00:00",
   "forecastDate": "2026-11-27",
   "lastRunAt": "2026-11-27T08:01:02+00:00",
   "status": "ok",
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 9,
-    "losers": 6,
-    "unchanged": 0
+    "gainers": 1,
+    "losers": 9,
+    "unchanged": 5
   },
   "topGainer": {
-    "symbol": "ALI",
-    "name": "Ayala Land, Inc.",
+    "symbol": "MEG",
+    "name": "Megaworld Corporation",
     "sector": "Property",
-    "latestClose": 12.76,
-    "predictedClose": 14.36,
-    "pctChange": 12.54,
+    "latestClose": 1.99,
+    "predictedClose": 2.15,
+    "pctChange": 8.04,
     "direction": "bullish",
-    "bestModel": "ARIMA",
-    "confidence": 97.9
+    "bestModel": "LSTM",
+    "confidence": 88.4
   },
   "topLoser": {
     "symbol": "ICT",
     "name": "Intl. Container Terminal Services",
     "sector": "Services",
     "latestClose": 826.0,
-    "predictedClose": 663.02,
-    "pctChange": -19.73,
+    "predictedClose": 808.93,
+    "pctChange": -2.07,
     "direction": "bearish",
-    "bestModel": "LSTM",
-    "confidence": 98.0
+    "bestModel": "ARIMA",
+    "confidence": 97.8
   }
 }

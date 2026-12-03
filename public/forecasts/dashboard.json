@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-02T08:00:52.375903+00:00",
-  "forecastDate": "2026-12-02",
-  "lastRunAt": "2026-12-02T08:00:51+00:00",
-  "status": "no_files",
+  "generatedAt": "2026-12-03T08:00:56.924821+00:00",
+  "forecastDate": "2026-12-03",
+  "lastRunAt": "2026-12-03T08:00:56+00:00",
+  "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
   "sectors": [
@@ -28,28 +28,28 @@
     }
   ],
   "marketSummary": {
-    "gainers": 3,
-    "losers": 12,
+    "gainers": 6,
+    "losers": 9,
     "unchanged": 0
   },
   "topGainer": {
-    "symbol": "ICT",
-    "name": "Intl. Container Terminal Services",
-    "sector": "Services",
-    "latestClose": 760.0,
-    "predictedClose": 808.93,
-    "pctChange": 6.44,
+    "symbol": "MEG",
+    "name": "Megaworld Corporation",
+    "sector": "Property",
+    "latestClose": 1.96,
+    "predictedClose": 2.15,
+    "pctChange": 9.69,
     "direction": "bullish",
-    "bestModel": "ARIMA",
-    "confidence": 97.8
+    "bestModel": "LSTM",
+    "confidence": 88.4
   },
   "topLoser": {
     "symbol": "MER",
     "name": "Manila Electric Company",
     "sector": "Industrial",
-    "latestClose": 419.0,
+    "latestClose": 452.8,
     "predictedClose": 392.62,
-    "pctChange": -6.3,
+    "pctChange": -13.29,
     "direction": "bearish",
     "bestModel": "Lag-Informed Regression",
     "confidence": 98.1

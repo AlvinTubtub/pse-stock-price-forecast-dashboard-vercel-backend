@@ -2,10 +2,10 @@
   "symbol": "SCC",
   "name": "Semirara Mining and Power Corp.",
   "sector": "Mining and Oil",
-  "previousClose": 10.0,
+  "previousClose": 9.74,
   "predictedClose": 8.87,
-  "pesoChange": -1.13,
-  "pctChange": -11.3,
+  "pesoChange": -0.87,
+  "pctChange": -8.93,
   "direction": "bearish",
   "model": "ARIMA",
   "confidence": 98.6,
@@ -42,14 +42,6 @@
     "lstm": 9.54
   },
   "ohlcv": [
-    {
-      "date": "2026-03-11",
-      "open": 28.5,
-      "high": 28.55,
-      "low": 28.0,
-      "close": 28.4,
-      "volume": 2252900
-    },
     {
       "date": "2026-03-12",
       "open": 28.5,
@@ -1481,6 +1473,14 @@
       "low": 9.03,
       "close": 10.0,
       "volume": 41565983
+    },
+    {
+      "date": "2026-12-04",
+      "open": 10.4,
+      "high": 11.24,
+      "low": 9.67,
+      "close": 9.74,
+      "volume": 85541775
     }
   ],
   "backtestActual": [

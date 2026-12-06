@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T08:01:00.107560+00:00",
+  "generatedAt": "2026-12-06T07:10:00.832035+00:00",
   "forecastDate": "2026-12-04",
   "lastRunAt": "2026-12-04T08:00:59+00:00",
   "status": "ok",
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 9,
-    "losers": 6,
-    "unchanged": 0
+    "gainers": 5,
+    "losers": 8,
+    "unchanged": 2
   },
   "topGainer": {
-    "symbol": "MEG",
-    "name": "Megaworld Corporation",
-    "sector": "Property",
-    "latestClose": 1.93,
-    "predictedClose": 2.15,
-    "pctChange": 11.4,
+    "symbol": "MER",
+    "name": "Manila Electric Company",
+    "sector": "Industrial",
+    "latestClose": 427.0,
+    "predictedClose": 431.87,
+    "pctChange": 1.14,
     "direction": "bullish",
-    "bestModel": "LSTM",
-    "confidence": 88.4
+    "bestModel": "Lag-Informed Regression",
+    "confidence": 98.0
   },
   "topLoser": {
-    "symbol": "SCC",
-    "name": "Semirara Mining and Power Corp.",
+    "symbol": "NIKL",
+    "name": "Nickel Asia Corporation",
     "sector": "Mining and Oil",
-    "latestClose": 9.74,
-    "predictedClose": 8.87,
-    "pctChange": -8.93,
+    "latestClose": 3.42,
+    "predictedClose": 3.41,
+    "pctChange": -0.29,
     "direction": "bearish",
-    "bestModel": "ARIMA",
-    "confidence": 98.6
+    "bestModel": "LSTM",
+    "confidence": 94.0
   }
 }

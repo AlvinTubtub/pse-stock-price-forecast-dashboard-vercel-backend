@@ -2,10 +2,10 @@
   "symbol": "SHLPH",
   "name": "Pilipinas Shell Petroleum Corp.",
   "sector": "Industrial",
-  "previousClose": 6.6,
+  "previousClose": 6.7,
   "predictedClose": 6.59,
-  "pesoChange": -0.01,
-  "pctChange": -0.15,
+  "pesoChange": -0.11,
+  "pctChange": -1.64,
   "direction": "bearish",
   "model": "ARIMA",
   "confidence": 96.4,
@@ -42,14 +42,6 @@
     "lstm": 6.76
   },
   "ohlcv": [
-    {
-      "date": "2026-03-12",
-      "open": 11.02,
-      "high": 11.46,
-      "low": 10.72,
-      "close": 11.42,
-      "volume": 2157900
-    },
     {
       "date": "2026-03-13",
       "open": 11.46,
@@ -1481,6 +1473,14 @@
       "low": 6.51,
       "close": 6.6,
       "volume": 3559854
+    },
+    {
+      "date": "2026-12-07",
+      "open": 6.6,
+      "high": 6.81,
+      "low": 6.34,
+      "close": 6.7,
+      "volume": 1704372
     }
   ],
   "backtestActual": [

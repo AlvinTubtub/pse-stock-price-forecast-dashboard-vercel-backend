@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T08:00:59.763431+00:00",
-  "forecastDate": "2026-12-09",
-  "lastRunAt": "2026-12-09T08:00:59+00:00",
+  "generatedAt": "2026-12-10T08:00:57.966724+00:00",
+  "forecastDate": "2026-12-10",
+  "lastRunAt": "2026-12-10T08:00:57+00:00",
   "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 5,
-    "losers": 10,
+    "gainers": 4,
+    "losers": 11,
     "unchanged": 0
   },
   "topGainer": {
     "symbol": "SCC",
     "name": "Semirara Mining and Power Corp.",
     "sector": "Mining and Oil",
-    "latestClose": 9.3,
+    "latestClose": 9.48,
     "predictedClose": 9.73,
-    "pctChange": 4.62,
+    "pctChange": 2.64,
     "direction": "bullish",
     "bestModel": "ARIMA",
     "confidence": 98.7
   },
   "topLoser": {
-    "symbol": "PGOLD",
-    "name": "Puregold Price Club, Inc.",
-    "sector": "Services",
-    "latestClose": 41.2,
-    "predictedClose": 39.15,
-    "pctChange": -4.98,
+    "symbol": "ALI",
+    "name": "Ayala Land, Inc.",
+    "sector": "Property",
+    "latestClose": 13.28,
+    "predictedClose": 12.48,
+    "pctChange": -6.02,
     "direction": "bearish",
     "bestModel": "Lag-Informed Regression",
-    "confidence": 91.3
+    "confidence": 98.1
   }
 }

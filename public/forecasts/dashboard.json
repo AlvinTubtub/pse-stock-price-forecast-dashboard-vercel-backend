@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T08:00:57.966724+00:00",
-  "forecastDate": "2026-12-10",
-  "lastRunAt": "2026-12-10T08:00:57+00:00",
+  "generatedAt": "2026-12-11T08:01:03.577302+00:00",
+  "forecastDate": "2026-12-11",
+  "lastRunAt": "2026-12-11T08:01:03+00:00",
   "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
@@ -28,17 +28,17 @@
     }
   ],
   "marketSummary": {
-    "gainers": 4,
-    "losers": 11,
+    "gainers": 7,
+    "losers": 8,
     "unchanged": 0
   },
   "topGainer": {
     "symbol": "SCC",
     "name": "Semirara Mining and Power Corp.",
     "sector": "Mining and Oil",
-    "latestClose": 9.48,
+    "latestClose": 9.14,
     "predictedClose": 9.73,
-    "pctChange": 2.64,
+    "pctChange": 6.46,
     "direction": "bullish",
     "bestModel": "ARIMA",
     "confidence": 98.7

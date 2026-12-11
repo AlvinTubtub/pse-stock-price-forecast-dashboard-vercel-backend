@@ -2,10 +2,10 @@
   "symbol": "SECB",
   "name": "Security Bank Corporation",
   "sector": "Financials",
-  "previousClose": 60.2,
+  "previousClose": 60.0,
   "predictedClose": 59.08,
-  "pesoChange": -1.12,
-  "pctChange": -1.86,
+  "pesoChange": -0.92,
+  "pctChange": -1.53,
   "direction": "bearish",
   "model": "ARIMA",
   "confidence": 91.0,
@@ -42,14 +42,6 @@
     "lstm": 63.54
   },
   "ohlcv": [
-    {
-      "date": "2026-03-17",
-      "open": 66.5,
-      "high": 67.15,
-      "low": 66.5,
-      "close": 66.75,
-      "volume": 64260
-    },
     {
       "date": "2026-03-18",
       "open": 66.75,
@@ -1481,6 +1473,14 @@
       "low": 59.6,
       "close": 60.2,
       "volume": 2404987
+    },
+    {
+      "date": "2026-12-11",
+      "open": 60.0,
+      "high": 60.05,
+      "low": 59.65,
+      "close": 60.0,
+      "volume": 10742818
     }
   ],
   "backtestActual": [

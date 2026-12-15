@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T09:31:07.284591+00:00",
-  "forecastDate": "2026-12-14",
-  "lastRunAt": "2026-12-14T09:31:06+00:00",
+  "generatedAt": "2026-12-15T08:01:02.189036+00:00",
+  "forecastDate": "2026-12-15",
+  "lastRunAt": "2026-12-15T08:01:01+00:00",
   "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 4,
-    "losers": 11,
+    "gainers": 5,
+    "losers": 10,
     "unchanged": 0
   },
   "topGainer": {
-    "symbol": "APX",
-    "name": "Apex Mining Co., Inc.",
+    "symbol": "SCC",
+    "name": "Semirara Mining and Power Corp.",
     "sector": "Mining and Oil",
-    "latestClose": 16.14,
-    "predictedClose": 16.24,
-    "pctChange": 0.62,
+    "latestClose": 8.27,
+    "predictedClose": 9.13,
+    "pctChange": 10.4,
     "direction": "bullish",
-    "bestModel": "LSTM",
-    "confidence": 91.7
+    "bestModel": "ARIMA",
+    "confidence": 98.8
   },
   "topLoser": {
-    "symbol": "SHLPH",
-    "name": "Pilipinas Shell Petroleum Corp.",
+    "symbol": "MER",
+    "name": "Manila Electric Company",
     "sector": "Industrial",
-    "latestClose": 6.89,
-    "predictedClose": 6.67,
-    "pctChange": -3.19,
+    "latestClose": 454.0,
+    "predictedClose": 435.96,
+    "pctChange": -3.97,
     "direction": "bearish",
-    "bestModel": "ARIMA",
-    "confidence": 96.4
+    "bestModel": "Lag-Informed Regression",
+    "confidence": 98.1
   }
 }

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T08:01:07.572259+00:00",
-  "forecastDate": "2026-12-16",
-  "lastRunAt": "2026-12-16T08:01:07+00:00",
+  "generatedAt": "2026-12-17T08:00:59.961548+00:00",
+  "forecastDate": "2026-12-17",
+  "lastRunAt": "2026-12-17T08:00:59+00:00",
   "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
@@ -28,17 +28,17 @@
     }
   ],
   "marketSummary": {
-    "gainers": 9,
-    "losers": 6,
+    "gainers": 11,
+    "losers": 4,
     "unchanged": 0
   },
   "topGainer": {
     "symbol": "SCC",
     "name": "Semirara Mining and Power Corp.",
     "sector": "Mining and Oil",
-    "latestClose": 8.3,
+    "latestClose": 8.45,
     "predictedClose": 9.13,
-    "pctChange": 10.0,
+    "pctChange": 8.05,
     "direction": "bullish",
     "bestModel": "ARIMA",
     "confidence": 98.8
@@ -47,9 +47,9 @@
     "symbol": "BPI",
     "name": "Bank of the Philippine Islands",
     "sector": "Financials",
-    "latestClose": 97.5,
+    "latestClose": 97.75,
     "predictedClose": 95.4,
-    "pctChange": -2.15,
+    "pctChange": -2.4,
     "direction": "bearish",
     "bestModel": "Lag-Informed Regression",
     "confidence": 94.8

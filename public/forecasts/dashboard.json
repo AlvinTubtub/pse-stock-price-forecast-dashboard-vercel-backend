@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:01:14.481758+00:00",
+  "generatedAt": "2026-12-20T05:15:23.957685+00:00",
   "forecastDate": "2026-12-18",
   "lastRunAt": "2026-12-18T08:01:14+00:00",
   "status": "ok",
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 8,
-    "losers": 7,
-    "unchanged": 0
+    "gainers": 3,
+    "losers": 8,
+    "unchanged": 4
   },
   "topGainer": {
-    "symbol": "SCC",
-    "name": "Semirara Mining and Power Corp.",
-    "sector": "Mining and Oil",
-    "latestClose": 8.4,
-    "predictedClose": 9.13,
-    "pctChange": 8.69,
+    "symbol": "ICT",
+    "name": "Intl. Container Terminal Services",
+    "sector": "Services",
+    "latestClose": 780.0,
+    "predictedClose": 782.56,
+    "pctChange": 0.33,
     "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 98.8
+    "confidence": 97.3
   },
   "topLoser": {
     "symbol": "BPI",
     "name": "Bank of the Philippine Islands",
     "sector": "Financials",
     "latestClose": 100.0,
-    "predictedClose": 95.4,
-    "pctChange": -4.6,
+    "predictedClose": 99.59,
+    "pctChange": -0.41,
     "direction": "bearish",
-    "bestModel": "Lag-Informed Regression",
+    "bestModel": "ARIMA",
     "confidence": 94.8
   }
 }

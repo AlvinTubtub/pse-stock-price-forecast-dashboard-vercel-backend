@@ -1,17 +1,17 @@
 {
-  "ALI": "Lag-Informed Regression",
+  "ALI": "ARIMA",
   "APX": "LSTM",
-  "BPI": "Lag-Informed Regression",
+  "BPI": "ARIMA",
   "GLO": "ARIMA",
   "ICT": "ARIMA",
   "JFC": "Lag-Informed Regression",
   "MBT": "Lag-Informed Regression",
   "MEG": "ARIMA",
   "MER": "Lag-Informed Regression",
-  "NIKL": "ARIMA",
-  "PGOLD": "ARIMA",
+  "NIKL": "LSTM",
+  "PGOLD": "Lag-Informed Regression",
   "SCC": "ARIMA",
   "SECB": "ARIMA",
   "SHLPH": "ARIMA",
-  "SMPH": "Lag-Informed Regression"
+  "SMPH": "ARIMA"
 }

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T05:15:23.957685+00:00",
-  "forecastDate": "2026-12-18",
-  "lastRunAt": "2026-12-18T08:01:14+00:00",
+  "generatedAt": "2026-12-21T09:31:14.247551+00:00",
+  "forecastDate": "2026-12-21",
+  "lastRunAt": "2026-12-21T09:31:13+00:00",
   "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 3,
-    "losers": 8,
-    "unchanged": 4
+    "gainers": 7,
+    "losers": 6,
+    "unchanged": 2
   },
   "topGainer": {
-    "symbol": "ICT",
-    "name": "Intl. Container Terminal Services",
-    "sector": "Services",
-    "latestClose": 780.0,
-    "predictedClose": 782.56,
-    "pctChange": 0.33,
+    "symbol": "SCC",
+    "name": "Semirara Mining and Power Corp.",
+    "sector": "Mining and Oil",
+    "latestClose": 8.11,
+    "predictedClose": 8.4,
+    "pctChange": 3.58,
     "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 97.3
+    "confidence": 98.8
   },
   "topLoser": {
-    "symbol": "BPI",
-    "name": "Bank of the Philippine Islands",
-    "sector": "Financials",
-    "latestClose": 100.0,
-    "predictedClose": 99.59,
-    "pctChange": -0.41,
+    "symbol": "MER",
+    "name": "Manila Electric Company",
+    "sector": "Industrial",
+    "latestClose": 440.6,
+    "predictedClose": 420.81,
+    "pctChange": -4.49,
     "direction": "bearish",
-    "bestModel": "ARIMA",
-    "confidence": 94.8
+    "bestModel": "Lag-Informed Regression",
+    "confidence": 98.1
   }
 }

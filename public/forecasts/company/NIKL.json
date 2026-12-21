@@ -2,11 +2,11 @@
   "symbol": "NIKL",
   "name": "Nickel Asia Corporation",
   "sector": "Mining and Oil",
-  "previousClose": 3.27,
+  "previousClose": 3.4,
   "predictedClose": 3.27,
-  "pesoChange": 0.0,
-  "pctChange": 0.0,
-  "direction": "bullish",
+  "pesoChange": -0.13,
+  "pctChange": -3.82,
+  "direction": "bearish",
   "model": "LSTM",
   "confidence": 94.2,
   "metrics": {
@@ -42,14 +42,6 @@
     "lstm": 3.27
   },
   "ohlcv": [
-    {
-      "date": "2026-03-26",
-      "open": 4.22,
-      "high": 4.39,
-      "low": 4.14,
-      "close": 4.34,
-      "volume": 6882000
-    },
     {
       "date": "2026-03-27",
       "open": 4.34,
@@ -1481,6 +1473,14 @@
       "low": 3.24,
       "close": 3.27,
       "volume": 38664990
+    },
+    {
+      "date": "2026-12-21",
+      "open": 3.3,
+      "high": 3.42,
+      "low": 3.3,
+      "close": 3.4,
+      "volume": 4412410
     }
   ],
   "backtestActual": [

@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-23T08:01:06.535418+00:00",
-  "forecastDate": "2026-12-23",
-  "lastRunAt": "2026-12-23T08:01:06+00:00",
-  "status": "no_files",
+  "generatedAt": "2026-12-24T08:01:02.267822+00:00",
+  "forecastDate": "2026-12-24",
+  "lastRunAt": "2026-12-24T08:01:01+00:00",
+  "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
   "sectors": [
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 7,
-    "losers": 6,
-    "unchanged": 2
+    "gainers": 5,
+    "losers": 10,
+    "unchanged": 0
   },
   "topGainer": {
-    "symbol": "SCC",
-    "name": "Semirara Mining and Power Corp.",
-    "sector": "Mining and Oil",
-    "latestClose": 8.11,
-    "predictedClose": 8.4,
-    "pctChange": 3.58,
+    "symbol": "SECB",
+    "name": "Security Bank Corporation",
+    "sector": "Financials",
+    "latestClose": 60.75,
+    "predictedClose": 61.39,
+    "pctChange": 1.05,
     "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 98.8
+    "confidence": 91.5
   },
   "topLoser": {
-    "symbol": "MER",
-    "name": "Manila Electric Company",
-    "sector": "Industrial",
-    "latestClose": 440.6,
-    "predictedClose": 420.81,
-    "pctChange": -4.49,
+    "symbol": "NIKL",
+    "name": "Nickel Asia Corporation",
+    "sector": "Mining and Oil",
+    "latestClose": 3.45,
+    "predictedClose": 3.27,
+    "pctChange": -5.22,
     "direction": "bearish",
-    "bestModel": "Lag-Informed Regression",
-    "confidence": 98.1
+    "bestModel": "LSTM",
+    "confidence": 94.2
   }
 }

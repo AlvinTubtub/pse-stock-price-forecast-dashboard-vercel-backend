@@ -4,31 +4,31 @@
     "name": "Security Bank Corporation",
     "sector": "Financials",
     "latestClose": 60.75,
-    "predictedClose": 61.39,
-    "pctChange": 1.05,
+    "predictedClose": 60.77,
+    "pctChange": 0.03,
     "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 91.5
+    "confidence": 91.6
   },
   {
     "symbol": "BPI",
     "name": "Bank of the Philippine Islands",
     "sector": "Financials",
     "latestClose": 98.8,
-    "predictedClose": 99.59,
-    "pctChange": 0.8,
-    "direction": "bullish",
+    "predictedClose": 98.75,
+    "pctChange": -0.05,
+    "direction": "bearish",
     "bestModel": "ARIMA",
-    "confidence": 94.8
+    "confidence": 94.7
   },
   {
     "symbol": "MBT",
     "name": "Metropolitan Bank & Trust Co.",
     "sector": "Financials",
     "latestClose": 61.85,
-    "predictedClose": 62.12,
-    "pctChange": 0.44,
-    "direction": "bullish",
+    "predictedClose": 61.76,
+    "pctChange": -0.15,
+    "direction": "bearish",
     "bestModel": "Lag-Informed Regression",
     "confidence": 93.5
   },
@@ -37,8 +37,8 @@
     "name": "Manila Electric Company",
     "sector": "Industrial",
     "latestClose": 441.8,
-    "predictedClose": 420.81,
-    "pctChange": -4.75,
+    "predictedClose": 440.7,
+    "pctChange": -0.25,
     "direction": "bearish",
     "bestModel": "Lag-Informed Regression",
     "confidence": 98.1
@@ -48,8 +48,8 @@
     "name": "Jollibee Foods Corporation",
     "sector": "Industrial",
     "latestClose": 147.0,
-    "predictedClose": 143.97,
-    "pctChange": -2.06,
+    "predictedClose": 146.97,
+    "pctChange": -0.02,
     "direction": "bearish",
     "bestModel": "Lag-Informed Regression",
     "confidence": 97.6
@@ -59,109 +59,109 @@
     "name": "Pilipinas Shell Petroleum Corp.",
     "sector": "Industrial",
     "latestClose": 6.59,
-    "predictedClose": 6.64,
-    "pctChange": 0.76,
+    "predictedClose": 6.59,
+    "pctChange": 0.0,
     "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 96.3
+    "confidence": 96.2
   },
   {
     "symbol": "MEG",
     "name": "Megaworld Corporation",
     "sector": "Property",
     "latestClose": 2.09,
-    "predictedClose": 2.04,
-    "pctChange": -2.39,
-    "direction": "bearish",
+    "predictedClose": 2.09,
+    "pctChange": 0.0,
+    "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 88.4
+    "confidence": 88.2
   },
   {
     "symbol": "ALI",
     "name": "Ayala Land, Inc.",
     "sector": "Property",
     "latestClose": 14.5,
-    "predictedClose": 13.78,
-    "pctChange": -4.97,
+    "predictedClose": 14.48,
+    "pctChange": -0.14,
     "direction": "bearish",
     "bestModel": "ARIMA",
-    "confidence": 98.2
+    "confidence": 98.1
   },
   {
     "symbol": "SMPH",
     "name": "SM Prime Holdings, Inc.",
     "sector": "Property",
     "latestClose": 17.0,
-    "predictedClose": 16.43,
-    "pctChange": -3.35,
+    "predictedClose": 16.88,
+    "pctChange": -0.71,
     "direction": "bearish",
     "bestModel": "ARIMA",
-    "confidence": 96.9
+    "confidence": 96.8
   },
   {
     "symbol": "GLO",
     "name": "Globe Telecom, Inc.",
     "sector": "Services",
     "latestClose": 1260.0,
-    "predictedClose": 1202.44,
-    "pctChange": -4.57,
+    "predictedClose": 1259.48,
+    "pctChange": -0.04,
     "direction": "bearish",
     "bestModel": "ARIMA",
-    "confidence": 97.3
+    "confidence": 97.4
   },
   {
     "symbol": "PGOLD",
     "name": "Puregold Price Club, Inc.",
     "sector": "Services",
     "latestClose": 41.15,
-    "predictedClose": 41.1,
-    "pctChange": -0.12,
-    "direction": "bearish",
-    "bestModel": "Lag-Informed Regression",
-    "confidence": 91.1
+    "predictedClose": 41.17,
+    "pctChange": 0.05,
+    "direction": "bullish",
+    "bestModel": "ARIMA",
+    "confidence": 91.0
   },
   {
     "symbol": "ICT",
     "name": "Intl. Container Terminal Services",
     "sector": "Services",
     "latestClose": 800.0,
-    "predictedClose": 782.56,
-    "pctChange": -2.18,
+    "predictedClose": 795.9,
+    "pctChange": -0.51,
     "direction": "bearish",
     "bestModel": "ARIMA",
-    "confidence": 97.3
+    "confidence": 97.2
   },
   {
     "symbol": "APX",
     "name": "Apex Mining Co., Inc.",
     "sector": "Mining and Oil",
     "latestClose": 15.92,
-    "predictedClose": 16.02,
-    "pctChange": 0.63,
-    "direction": "bullish",
+    "predictedClose": 15.9,
+    "pctChange": -0.13,
+    "direction": "bearish",
     "bestModel": "LSTM",
-    "confidence": 90.8
+    "confidence": 90.6
   },
   {
     "symbol": "NIKL",
     "name": "Nickel Asia Corporation",
     "sector": "Mining and Oil",
     "latestClose": 3.45,
-    "predictedClose": 3.27,
-    "pctChange": -5.22,
-    "direction": "bearish",
-    "bestModel": "LSTM",
-    "confidence": 94.2
+    "predictedClose": 3.45,
+    "pctChange": 0.0,
+    "direction": "bullish",
+    "bestModel": "ARIMA",
+    "confidence": 94.3
   },
   {
     "symbol": "SCC",
     "name": "Semirara Mining and Power Corp.",
     "sector": "Mining and Oil",
     "latestClose": 8.78,
-    "predictedClose": 8.4,
-    "pctChange": -4.33,
-    "direction": "bearish",
+    "predictedClose": 8.8,
+    "pctChange": 0.23,
+    "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 98.8
+    "confidence": 98.9
   }
 ]

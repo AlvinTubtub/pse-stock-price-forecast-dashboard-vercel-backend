@@ -1,11 +1,11 @@
 {
   "best_model_consistency": {
     "counts": {
-      "arima": 9,
-      "lag_reg": 4,
-      "lstm": 2
+      "arima": 11,
+      "lag_reg": 3,
+      "lstm": 1
     },
-    "dominant_count": 9,
+    "dominant_count": 11,
     "dominant_model": "arima",
     "min_required": 8,
     "pass": true,
@@ -31,271 +31,271 @@
   "diebold_mariano": {
     "ALI": {
       "arima vs lstm": {
-        "dm_statistic": -4.558967916852051,
-        "holm_p_value": 2.3784981762808854e-05,
-        "p_value": 8.037492825963e-06
+        "dm_statistic": -4.561915390957323,
+        "holm_p_value": 2.343124433612509e-05,
+        "p_value": 7.934003483756058e-06
       },
       "lag_reg vs arima": {
-        "dm_statistic": -0.2936178784923082,
-        "holm_p_value": 0.7692925459770228,
-        "p_value": 0.7692925459770228
+        "dm_statistic": -0.37328680930306246,
+        "holm_p_value": 0.7092500594719606,
+        "p_value": 0.7092500594719606
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -4.562078122996923,
-        "holm_p_value": 2.3784981762808854e-05,
-        "p_value": 7.928327254269618e-06
+        "dm_statistic": -4.565484144986179,
+        "holm_p_value": 2.343124433612509e-05,
+        "p_value": 7.810414778708363e-06
       }
     },
     "APX": {
       "arima vs lstm": {
-        "dm_statistic": 0.5970584842691811,
-        "holm_p_value": 0.5727178439121925,
-        "p_value": 0.5510065208690058
+        "dm_statistic": 0.461408980097609,
+        "holm_p_value": 0.644904811149615,
+        "p_value": 0.644904811149615
       },
       "lag_reg vs arima": {
-        "dm_statistic": 1.468463003051016,
-        "holm_p_value": 0.4296917532771074,
-        "p_value": 0.14323058442570247
+        "dm_statistic": 1.7990465761580163,
+        "holm_p_value": 0.21963742897196492,
+        "p_value": 0.07321247632398831
       },
       "lag_reg vs lstm": {
-        "dm_statistic": 1.0684169723302,
-        "holm_p_value": 0.5727178439121925,
-        "p_value": 0.28635892195609625
+        "dm_statistic": 1.0281725613489572,
+        "holm_p_value": 0.609716893677339,
+        "p_value": 0.3048584468386695
       }
     },
     "BPI": {
       "arima vs lstm": {
-        "dm_statistic": -4.0660361345728955,
-        "holm_p_value": 0.00019277225355596173,
-        "p_value": 6.425741785198724e-05
+        "dm_statistic": -4.774444192120066,
+        "holm_p_value": 9.249197141514287e-06,
+        "p_value": 3.0830657138380957e-06
       },
       "lag_reg vs arima": {
-        "dm_statistic": 1.2391741694965275,
-        "holm_p_value": 0.2164524500907059,
-        "p_value": 0.2164524500907059
+        "dm_statistic": 1.1985259171680704,
+        "holm_p_value": 0.2318563762620054,
+        "p_value": 0.2318563762620054
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -4.052584757732549,
-        "holm_p_value": 0.00019277225355596173,
-        "p_value": 6.782233049373865e-05
+        "dm_statistic": -4.761511378310914,
+        "holm_p_value": 9.249197141514287e-06,
+        "p_value": 3.269696941643474e-06
       }
     },
     "GLO": {
       "arima vs lstm": {
-        "dm_statistic": -6.400034364313122,
-        "holm_p_value": 2.2963690948785143e-09,
-        "p_value": 7.657456890797221e-10
+        "dm_statistic": -6.547028035625305,
+        "holm_p_value": 9.858094340842172e-10,
+        "p_value": 3.2879632350102383e-10
       },
       "lag_reg vs arima": {
-        "dm_statistic": 0.5272680384868154,
-        "holm_p_value": 0.5984769274848847,
-        "p_value": 0.5984769274848847
+        "dm_statistic": 0.05505293196005342,
+        "holm_p_value": 0.9561400891491074,
+        "p_value": 0.9561400891491074
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -6.400101566741411,
-        "holm_p_value": 2.2963690948785143e-09,
-        "p_value": 7.654563649595048e-10
+        "dm_statistic": -6.5471308630281735,
+        "holm_p_value": 9.858094340842172e-10,
+        "p_value": 3.2860314469473906e-10
       }
     },
     "ICT": {
       "arima vs lstm": {
-        "dm_statistic": -3.5314833977800335,
-        "holm_p_value": 0.0004922504386251081,
-        "p_value": 0.0004922504386251081
+        "dm_statistic": -3.7921239989011,
+        "holm_p_value": 0.00018717322111161394,
+        "p_value": 0.00018717322111161394
       },
       "lag_reg vs arima": {
-        "dm_statistic": 5.281429530062861,
-        "holm_p_value": 8.385628624818509e-07,
-        "p_value": 2.7952095416061695e-07
+        "dm_statistic": 5.294535766113605,
+        "holm_p_value": 7.816870357668648e-07,
+        "p_value": 2.605623452556216e-07
       },
       "lag_reg vs lstm": {
-        "dm_statistic": 5.281171066902088,
-        "holm_p_value": 8.385628624818509e-07,
-        "p_value": 2.7987576278754034e-07
+        "dm_statistic": 5.294010656706662,
+        "holm_p_value": 7.816870357668648e-07,
+        "p_value": 2.612365079812662e-07
       }
     },
     "JFC": {
       "arima vs lstm": {
-        "dm_statistic": -5.238826797281324,
-        "holm_p_value": 9.999370198521262e-07,
-        "p_value": 3.4529531856009044e-07
+        "dm_statistic": -5.6130681671337035,
+        "holm_p_value": 1.5510495088300047e-07,
+        "p_value": 5.308042139162694e-08
       },
       "lag_reg vs arima": {
-        "dm_statistic": -1.1653571340400015,
-        "holm_p_value": 0.2449940872344054,
-        "p_value": 0.2449940872344054
+        "dm_statistic": -1.1199430478298404,
+        "holm_p_value": 0.26382146908931947,
+        "p_value": 0.26382146908931947
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -5.246065456081076,
-        "holm_p_value": 9.999370198521262e-07,
-        "p_value": 3.3331233995070875e-07
+        "dm_statistic": -5.618198138553184,
+        "holm_p_value": 1.5510495088300047e-07,
+        "p_value": 5.170165029433349e-08
       }
     },
     "MBT": {
       "arima vs lstm": {
-        "dm_statistic": -5.01902593904498,
-        "holm_p_value": 1.978899780041843e-06,
-        "p_value": 9.894498900209214e-07
+        "dm_statistic": -4.08926579612264,
+        "holm_p_value": 0.00011689887403720789,
+        "p_value": 5.8449437018603945e-05
       },
       "lag_reg vs arima": {
-        "dm_statistic": -0.798354742319371,
-        "holm_p_value": 0.4254254286867418,
-        "p_value": 0.4254254286867418
+        "dm_statistic": -0.8397972128309915,
+        "holm_p_value": 0.401827694006581,
+        "p_value": 0.401827694006581
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -5.253718847955735,
-        "holm_p_value": 9.604797710505153e-07,
-        "p_value": 3.201599236835051e-07
+        "dm_statistic": -4.3219029864866245,
+        "holm_p_value": 6.712964683996958e-05,
+        "p_value": 2.2376548946656527e-05
       }
     },
     "MEG": {
       "arima vs lstm": {
-        "dm_statistic": -0.04497246575184842,
+        "dm_statistic": 0.002821631117476474,
         "holm_p_value": 1.0,
-        "p_value": 0.964165446259357
+        "p_value": 0.9977509263284388
       },
       "lag_reg vs arima": {
-        "dm_statistic": -1.0027684152875112,
-        "holm_p_value": 0.9508500254039891,
-        "p_value": 0.31695000846799637
+        "dm_statistic": -0.8667589218175864,
+        "holm_p_value": 1.0,
+        "p_value": 0.3869085704415498
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -0.0501731991918762,
+        "dm_statistic": -0.001795249480062771,
         "holm_p_value": 1.0,
-        "p_value": 0.960024754052508
+        "p_value": 0.9985690363576778
       }
     },
     "MER": {
       "arima vs lstm": {
-        "dm_statistic": -1.9439176465603485,
-        "holm_p_value": 0.08843206655091418,
-        "p_value": 0.053036396496049854
+        "dm_statistic": -4.70918908376961,
+        "holm_p_value": 8.268442348580152e-06,
+        "p_value": 4.134221174290076e-06
       },
       "lag_reg vs arima": {
-        "dm_statistic": -2.0541083117157446,
-        "holm_p_value": 0.08843206655091418,
-        "p_value": 0.04101355008642105
+        "dm_statistic": -2.0487352874311098,
+        "holm_p_value": 0.041536430964089766,
+        "p_value": 0.041536430964089766
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -2.189709774161311,
-        "holm_p_value": 0.08843206655091418,
-        "p_value": 0.029477355516971393
+        "dm_statistic": -4.810507399230773,
+        "holm_p_value": 7.8296446799353e-06,
+        "p_value": 2.609881559978433e-06
       }
     },
     "NIKL": {
       "arima vs lstm": {
-        "dm_statistic": 0.14798927900012296,
+        "dm_statistic": 0.08459263983043686,
         "holm_p_value": 1.0,
-        "p_value": 0.882470043554586
+        "p_value": 0.9326526822319994
       },
       "lag_reg vs arima": {
-        "dm_statistic": -0.1427601662168035,
+        "dm_statistic": -0.1217711519524095,
         "holm_p_value": 1.0,
-        "p_value": 0.886594130220449
+        "p_value": 0.903177693784053
       },
       "lag_reg vs lstm": {
-        "dm_statistic": 0.1391448449432023,
+        "dm_statistic": 0.07686216238553467,
         "holm_p_value": 1.0,
-        "p_value": 0.8894472693460456
+        "p_value": 0.9387944301600402
       }
     },
     "PGOLD": {
       "arima vs lstm": {
-        "dm_statistic": -1.5932056954739833,
-        "holm_p_value": 0.3285731971557071,
-        "p_value": 0.11237253417114212
+        "dm_statistic": -2.2949208350410295,
+        "holm_p_value": 0.06183021755558227,
+        "p_value": 0.022563333775205363
       },
       "lag_reg vs arima": {
-        "dm_statistic": 0.3800056566917681,
-        "holm_p_value": 0.7042625635329394,
-        "p_value": 0.7042625635329394
+        "dm_statistic": 0.3443417676639756,
+        "holm_p_value": 0.730877595864027,
+        "p_value": 0.730877595864027
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -1.6060310587031612,
-        "holm_p_value": 0.3285731971557071,
-        "p_value": 0.10952439905190237
+        "dm_statistic": -2.3298054575676392,
+        "holm_p_value": 0.06183021755558227,
+        "p_value": 0.020610072518527423
       }
     },
     "SCC": {
       "arima vs lstm": {
-        "dm_statistic": -1.2403661358346576,
-        "holm_p_value": 0.6407739990071573,
-        "p_value": 0.21599821130612495
+        "dm_statistic": -1.2433352154838961,
+        "holm_p_value": 0.6372449099131521,
+        "p_value": 0.21490440369004737
       },
       "lag_reg vs arima": {
-        "dm_statistic": 0.011066931578398548,
-        "holm_p_value": 0.9911788374930302,
-        "p_value": 0.9911788374930302
+        "dm_statistic": 0.004364448450103137,
+        "holm_p_value": 0.996521151769985,
+        "p_value": 0.996521151769985
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -1.2469139805900726,
-        "holm_p_value": 0.6407739990071573,
-        "p_value": 0.21359133300238575
+        "dm_statistic": -1.250133737610855,
+        "holm_p_value": 0.6372449099131521,
+        "p_value": 0.2124149699710507
       }
     },
     "SECB": {
       "arima vs lstm": {
-        "dm_statistic": -4.712725337951343,
-        "holm_p_value": 1.2230402739232815e-05,
-        "p_value": 4.076800913077605e-06
+        "dm_statistic": -4.4344965434034584,
+        "holm_p_value": 4.162685652442377e-05,
+        "p_value": 1.387561884147459e-05
       },
       "lag_reg vs arima": {
-        "dm_statistic": 0.4878421890493647,
-        "holm_p_value": 0.6260926253940637,
-        "p_value": 0.6260926253940637
+        "dm_statistic": 0.5048658358760734,
+        "holm_p_value": 0.6141013913151023,
+        "p_value": 0.6141013913151023
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -4.694773260836653,
-        "holm_p_value": 1.2230402739232815e-05,
-        "p_value": 4.419639531461073e-06
+        "dm_statistic": -4.4195609747373235,
+        "holm_p_value": 4.162685652442377e-05,
+        "p_value": 1.4794563126363514e-05
       }
     },
     "SHLPH": {
       "arima vs lstm": {
-        "dm_statistic": -2.9651862385824805,
-        "holm_p_value": 0.009949098929509681,
-        "p_value": 0.0033163663098365603
+        "dm_statistic": -2.962284164093314,
+        "holm_p_value": 0.01004011595538179,
+        "p_value": 0.0033467053184605966
       },
       "lag_reg vs arima": {
-        "dm_statistic": 0.4494431138149961,
-        "holm_p_value": 0.6534998864960007,
-        "p_value": 0.6534998864960007
+        "dm_statistic": 0.4364007347372389,
+        "holm_p_value": 0.6629211449411869,
+        "p_value": 0.6629211449411869
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -2.932178968751658,
-        "holm_p_value": 0.009949098929509681,
-        "p_value": 0.003676774401687677
+        "dm_statistic": -2.929908363347552,
+        "holm_p_value": 0.01004011595538179,
+        "p_value": 0.0037028384339550247
       }
     },
     "SMPH": {
       "arima vs lstm": {
-        "dm_statistic": -5.7734350242470445,
-        "holm_p_value": 6.937715268939826e-08,
-        "p_value": 2.3125717563132753e-08
+        "dm_statistic": -4.948257771815996,
+        "holm_p_value": 4.139827957772013e-06,
+        "p_value": 1.379942652590671e-06
       },
       "lag_reg vs arima": {
-        "dm_statistic": 1.199651194778242,
-        "holm_p_value": 0.2314196683892773,
-        "p_value": 0.2314196683892773
+        "dm_statistic": 1.2991357014768585,
+        "holm_p_value": 0.1950990036284972,
+        "p_value": 0.1950990036284972
       },
       "lag_reg vs lstm": {
-        "dm_statistic": -5.763332951842658,
-        "holm_p_value": 6.937715268939826e-08,
-        "p_value": 2.4380334862073028e-08
+        "dm_statistic": -4.939699634003885,
+        "holm_p_value": 4.139827957772013e-06,
+        "p_value": 1.4362404376910831e-06
       }
     }
   },
   "friedman": {
     "n_companies": 15,
-    "p_value": 0.0023188899754337136,
-    "statistic": 12.133333333333326
+    "p_value": 0.00031382763161986354,
+    "statistic": 16.133333333333326
   },
   "n_companies": 15,
   "wilcoxon_holm_posthoc": {
     "arima vs lstm": {
-      "holm_p_value": 0.00128173828125,
-      "p_value": 0.00042724609375,
-      "statistic": 4.0
+      "holm_p_value": 0.00091552734375,
+      "p_value": 0.00030517578125,
+      "statistic": 3.0
     },
     "lag_reg vs arima": {
       "holm_p_value": 0.1353759765625,

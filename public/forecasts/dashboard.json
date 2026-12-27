@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:01:09.272630+00:00",
+  "generatedAt": "2026-12-27T06:59:06.016469+00:00",
   "forecastDate": "2026-12-25",
   "lastRunAt": "2026-12-25T08:01:08+00:00",
   "status": "no_files",
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 5,
-    "losers": 10,
-    "unchanged": 0
+    "gainers": 3,
+    "losers": 9,
+    "unchanged": 3
   },
   "topGainer": {
-    "symbol": "SECB",
-    "name": "Security Bank Corporation",
-    "sector": "Financials",
-    "latestClose": 60.75,
-    "predictedClose": 61.39,
-    "pctChange": 1.05,
+    "symbol": "SCC",
+    "name": "Semirara Mining and Power Corp.",
+    "sector": "Mining and Oil",
+    "latestClose": 8.78,
+    "predictedClose": 8.8,
+    "pctChange": 0.23,
     "direction": "bullish",
     "bestModel": "ARIMA",
-    "confidence": 91.5
+    "confidence": 98.9
   },
   "topLoser": {
-    "symbol": "NIKL",
-    "name": "Nickel Asia Corporation",
-    "sector": "Mining and Oil",
-    "latestClose": 3.45,
-    "predictedClose": 3.27,
-    "pctChange": -5.22,
+    "symbol": "SMPH",
+    "name": "SM Prime Holdings, Inc.",
+    "sector": "Property",
+    "latestClose": 17.0,
+    "predictedClose": 16.88,
+    "pctChange": -0.71,
     "direction": "bearish",
-    "bestModel": "LSTM",
-    "confidence": 94.2
+    "bestModel": "ARIMA",
+    "confidence": 96.8
   }
 }

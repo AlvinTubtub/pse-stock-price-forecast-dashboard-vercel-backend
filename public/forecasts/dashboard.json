@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T06:59:06.016469+00:00",
-  "forecastDate": "2026-12-25",
-  "lastRunAt": "2026-12-25T08:01:08+00:00",
-  "status": "no_files",
+  "generatedAt": "2026-12-28T09:31:00.498031+00:00",
+  "forecastDate": "2026-12-28",
+  "lastRunAt": "2026-12-28T09:31:00+00:00",
+  "status": "ok",
   "totalCompanies": 15,
   "missingCompanies": [],
   "sectors": [
@@ -28,30 +28,30 @@
     }
   ],
   "marketSummary": {
-    "gainers": 3,
+    "gainers": 6,
     "losers": 9,
-    "unchanged": 3
+    "unchanged": 0
   },
   "topGainer": {
+    "symbol": "PGOLD",
+    "name": "Puregold Price Club, Inc.",
+    "sector": "Services",
+    "latestClose": 40.65,
+    "predictedClose": 41.17,
+    "pctChange": 1.28,
+    "direction": "bullish",
+    "bestModel": "ARIMA",
+    "confidence": 91.0
+  },
+  "topLoser": {
     "symbol": "SCC",
     "name": "Semirara Mining and Power Corp.",
     "sector": "Mining and Oil",
-    "latestClose": 8.78,
+    "latestClose": 9.27,
     "predictedClose": 8.8,
-    "pctChange": 0.23,
-    "direction": "bullish",
-    "bestModel": "ARIMA",
-    "confidence": 98.9
-  },
-  "topLoser": {
-    "symbol": "SMPH",
-    "name": "SM Prime Holdings, Inc.",
-    "sector": "Property",
-    "latestClose": 17.0,
-    "predictedClose": 16.88,
-    "pctChange": -0.71,
+    "pctChange": -5.07,
     "direction": "bearish",
     "bestModel": "ARIMA",
-    "confidence": 96.8
+    "confidence": 98.9
   }
 }

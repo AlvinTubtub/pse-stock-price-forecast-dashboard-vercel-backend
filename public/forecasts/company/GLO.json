@@ -2,10 +2,10 @@
   "symbol": "GLO",
   "name": "Globe Telecom, Inc.",
   "sector": "Services",
-  "previousClose": 1250.0,
+  "previousClose": 1227.0,
   "predictedClose": 1259.48,
-  "pesoChange": 9.48,
-  "pctChange": 0.76,
+  "pesoChange": 32.48,
+  "pctChange": 2.65,
   "direction": "bullish",
   "model": "ARIMA",
   "confidence": 97.4,
@@ -42,14 +42,6 @@
     "lstm": 1616.42
   },
   "ohlcv": [
-    {
-      "date": "2026-03-31",
-      "open": 1636.0,
-      "high": 1636.0,
-      "low": 1582.0,
-      "close": 1625.0,
-      "volume": 50005
-    },
     {
       "date": "2026-04-01",
       "open": 1625.0,
@@ -1481,6 +1473,14 @@
       "low": 1245.0,
       "close": 1250.0,
       "volume": 38554440
+    },
+    {
+      "date": "2026-12-29",
+      "open": 1258.0,
+      "high": 1258.0,
+      "low": 1227.0,
+      "close": 1227.0,
+      "volume": 41128985
     }
   ],
   "backtestActual": [
